@@ -1,0 +1,70 @@
+canonical_identifier: bkk:krp/KR6t0240/T/v1
+canonical_location: https://kanripo.org/bkk/KR6t0240/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0240_001-T.yaml, hash: 'sha256:f9c196cd84579921e719ec6d2e87020bc241604d81d77e64a431e8d79fcc1d8a'}
+  - {seq: 2, filename: KR6t0240_002-T.yaml, hash: 'sha256:4293226ce1fa35457b57f88b3951b8460905c78b9e28048b107424139c6cc5db'}
+  - {seq: 3, filename: KR6t0240_003-T.yaml, hash: 'sha256:1750cf0267db172256d635d14130c4ddfa9614c2ff9d8e40027bf427dc66a1a3'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0240_001-T.markers.yaml, hash: 'sha256:ff3c73b18efc08b6995e59a5760143614bc09d8d57e448d1125d1ed255e69764'}
+  - {seq: 2, role: markers, filename: assets/KR6t0240_002-T.markers.yaml, hash: 'sha256:7d42360b26bd08b58597111521ebe8017c612c2d49f073e36cb3c92063d16633'}
+  - {seq: 3, role: markers, filename: assets/KR6t0240_003-T.markers.yaml, hash: 'sha256:c558f396e4deb66fa2ab44813a827bbbfa0aac49e40630410d5c407fa1fb7970'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 13829
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 11631
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 11497
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6t0240_T_003-0164b09.h.3
+    span:
+    - body
+    - 0
+    - 11497
+  label: 胎藏入理鈔卷下
+  type: section
+  level: 2
+metadata:
+  title: 胎藏入理鈔
+  identifiers:
+    krp: KR6t0240
+    canon: T
+    vol: '79'
+    'no': '2534'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0240.xml
+  edition:
+    short: T
+hash: sha256:6e209bb20354cbd6f1f4721df6f8ed26e338b1dce0a0e9c06295a80df578c28c
